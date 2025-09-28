@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { UserDashboardData } from '../../models/dashboard-data.model';
+import { UserDashboardData } from '../../../models/dashboard-data.model';
 
 @Injectable({
   providedIn: 'root'

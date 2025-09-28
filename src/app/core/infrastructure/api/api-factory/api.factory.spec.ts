@@ -1,4 +1,4 @@
-import { UsersService } from '../../users/users.service';
+import { UsersService } from '../../core/users/users.service';
 import { AdminApiService } from '../admin-api/admin-api.service';
 import { ApiService } from '../api/api.service';
 import { ClientApiService } from '../client-api/client-api.service';

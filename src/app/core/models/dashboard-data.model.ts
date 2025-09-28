@@ -1,4 +1,4 @@
-import { AdminApiService } from "../services/admin-api/admin-api.service";
+import { AdminApiService } from "../infrastructure/api/admin-api/admin-api.service";
 
 export type DashboardData =
 | AdminDashboardData
